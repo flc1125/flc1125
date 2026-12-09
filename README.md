@@ -37,5 +37,5 @@ Do things that can influence others.
 
 - Blog: https://flc.io
 - Skills: https://skills.flc.io
-- Mote: https://mote.flc.io
+- Mote: https://mote.pub
 - Docs: https://docs.flc.io
