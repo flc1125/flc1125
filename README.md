@@ -23,6 +23,7 @@ Do things that can influence others.
 
 [![flc1125/go-gitlab-webhook](https://github-readme-stats.flc.io/api/pin/?username=flc1125&repo=go-gitlab-webhook&description_lines_count=2)](https://github.com/flc1125/go-gitlab-webhook)
 [![flc1125/youdu-bot-sdk](https://github-readme-stats.flc.io/api/pin/?username=flc1125&repo=youdu-bot-sdk&description_lines_count=2)](https://github.com/flc1125/youdu-bot-sdk)
+[![flc1125/go-build-tools](https://github-readme-stats.flc.io/api/pin/?username=flc1125&repo=go-build-tools&description_lines_count=2)](https://github.com/flc1125/go-build-tools)
 
 <!--
 💡 Labs
